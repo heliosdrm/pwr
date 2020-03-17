@@ -5,3 +5,5 @@ LICENSE
 README.md
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^CRAN-RELEASE$
+^cran-comments\.md$
