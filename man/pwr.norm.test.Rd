@@ -10,7 +10,8 @@ pwr.norm.test(d = NULL, n = NULL, sig.level = 0.05, power = NULL,
     alternative = c("two.sided","less","greater"))}
 
 \arguments{
-  \item{d}{Effect size d=mu-mu0}
+  \item{d}{Effect size d=(mu-mu0)/sigma (difference between the mean and the
+           null value divided by the standard deviation)}
   \item{n}{Number of observations}
   \item{sig.level}{Significance level (Type I error probability)}
   \item{power}{Power of test (1 minus Type II error probability)}
