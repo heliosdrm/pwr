@@ -1,7 +1,6 @@
 plot.power.htest <- function (x, ...){
   # initial checks
-  if (class(x) != 
-      "power.htest") 
+  if (!inherits(x, "power.htest"))
     stop("argument must be of class power.htest")
   pwr.methods <- c("One-sample t test power calculation", "Two-sample t test power calculation", "Paired t test power calculation", "t test power calculation", "Difference of proportion power calculation for binomial distribution (arcsine transformation)", "difference of proportion power calculation for binomial distribution (arcsine transformation)", "Balanced one-way analysis of variance power calculation", "Chi squared power calculation", "Mean power calculation for normal distribution with known variance", "proportion power calculation for binomial distribution (arcsine transformation)", "approximate correlation power calculation (arctangh transformation)")
   if(!(x$method %in% pwr.methods))

@@ -1,3 +1,13 @@
+2026-12-27
+
+* Version 1.3-1
+
+* Add improvements to documentation, ctb. Mark Colley (PRs #37, #39, #40).
+
+* R/plot.power.htest.R: fix note about comparison of class to string.
+
+* Add tests with testthat.
+
 2020-03-16
 
 * Version 1.3-0

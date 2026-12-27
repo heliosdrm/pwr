@@ -15,8 +15,8 @@ Power calculations along the lines of Cohen (1988)
 \tabular{ll}{
 Package: \tab pwr\cr
 Type: \tab Package\cr
-Version: \tab 1.3-0\cr
-Date: \tab 2020-03-16\cr
+Version: \tab 1.3-1\cr
+Date: \tab 2026-12-27\cr
 License: \tab GPL (>= 3) \cr
 }
 This package contains functions for basic power calculations using effect sizes and
@@ -38,7 +38,7 @@ This package contains functions for basic power calculations using effect sizes 
 \author{
 Stephane Champely, based on previous works by Claus Ekstrom and Peter Dalgaard,
 with contributions of Jeffrey Gill, Stephan Weibelzahl, Clay Ford,
-Aditya Anandkumar and Robert Volcic.
+Aditya Anandkumar, Robert Volcic and Mark Colley.
 
 Maintainer: Helios De Rosario-Martinez <helios.derosario@gmail.com>
 }
