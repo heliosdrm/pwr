@@ -14,7 +14,9 @@ ES.h(p1, p2)
   \item{p2}{Second proportion}
 }
 \details{
-The effect size is 2*asin(sqrt(p1))-2*asin(sqrt(p2))
+The effect size is \code{2*asin(sqrt(p1))-2*asin(sqrt(p2))}. This is a
+directional effect size: it is positive when \code{p1 > p2} and negative
+when \code{p1 < p2}.
 }
 \value{
   The corresponding effect size

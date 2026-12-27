@@ -12,7 +12,8 @@ pwr.t2n.test(n1 = NULL, n2= NULL, d = NULL, sig.level = 0.05, power = NULL,
 \arguments{
   \item{n1}{Number of observations in the first sample}
   \item{n2}{Number of observations in the second sample}
-  \item{d}{Effect size}
+  \item{d}{Directional effect size (Cohen's d), defined as \code{(mu1 - mu2)/sigma},
+           the difference between the means divided by the pooled standard deviation}
   \item{sig.level}{Significance level (Type I error probability)}
   \item{power}{Power of test (1 minus Type II error probability)}
   \item{alternative}{a character string specifying the alternative hypothesis,
@@ -26,6 +27,14 @@ pwr.t2n.test(n1 = NULL, n2= NULL, d = NULL, sig.level = 0.05, power = NULL,
      default so NULL must be explicitly passed if you want to compute
      it.
 
+ The effect size \code{d} is directional, preserving the sign of
+ \code{mu1 - mu2}. When \code{alternative = "two.sided"}, the sign is ignored
+ (\code{abs(d)} is used). For one-sided tests with \code{power > sig.level},
+ \code{alternative = "greater"} requires \code{d > 0} (i.e., \code{mu1 > mu2}),
+ whereas \code{alternative = "less"} requires \code{d < 0} (i.e., \code{mu1 < mu2}).
+ Because conventional effect size strings (\code{"small"}, \code{"medium"},
+ \code{"large"}) evaluate to positive values, pass a negative numeric value
+ for \code{d} when using \code{alternative = "less"} to solve for \code{n1} or \code{n2}.
 }
 \value{
    Object of class '"power.htest"', a list of the arguments
@@ -44,5 +53,8 @@ pwr.t2n.test(n1 = NULL, n2= NULL, d = NULL, sig.level = 0.05, power = NULL,
 
 ## Exercise 2.3 p. 437 from Cohen (1988)
 pwr.t2n.test(d=0.6,n1=90,n2=60,alternative="greater")
+
+## One-sided test with mu1 < mu2 requires negative d
+pwr.t2n.test(n2=50,d=-0.5,power=0.8,alternative="less")
 }
 \keyword{htest}
