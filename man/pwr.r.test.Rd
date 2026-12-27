@@ -17,7 +17,8 @@ pwr.r.test(n = NULL, r = NULL, sig.level = 0.05, power = NULL,
   \item{power}{Power of test (1 minus Type II error probability)}
   \item{alternative}{a character string specifying the alternative hypothesis,
           must be one of "two.sided" (default), "greater" or
-          "less"}}
+          "less". "greater" corresponds to correlation r > 0, "less" to
+          r < 0, and "two.sided" to r != 0.}}
 \details{
 These calculations use the Z' transformation of correlation coefficient :
 	Z'=arctanh(r) and a bias correction is applied. Note that
@@ -31,6 +32,13 @@ These calculations use the Z' transformation of correlation coefficient :
      default so NULL must be explicitly passed if you want to compute
      it.
 
+ The correlation \code{r} is directional. When \code{alternative = "two.sided"},
+ the sign is ignored (\code{abs(r)} is used). For one-sided tests with
+ \code{power > sig.level}, \code{alternative = "greater"} requires \code{r > 0},
+ whereas \code{alternative = "less"} requires \code{r < 0}. Because
+ conventional effect size strings (\code{"small"}, \code{"medium"},
+ \code{"large"}) evaluate to positive values, pass a negative numeric value
+ for \code{r} when using \code{alternative = "less"} to solve for \code{n}.
 }
 \value{
    Object of class '"power.htest"', a list of the arguments
