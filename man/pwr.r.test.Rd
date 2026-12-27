@@ -17,7 +17,8 @@ pwr.r.test(n = NULL, r = NULL, sig.level = 0.05, power = NULL,
   \item{power}{Power of test (1 minus Type II error probability)}
   \item{alternative}{a character string specifying the alternative hypothesis,
           must be one of "two.sided" (default), "greater" or
-          "less"}}
+          "less". "greater" corresponds to correlation r > 0, "less" to
+          r < 0, and "two.sided" to r != 0.}}
 \details{
 These calculations use the Z' transformation of correlation coefficient :
 	Z'=arctanh(r) and a bias correction is applied. Note that
