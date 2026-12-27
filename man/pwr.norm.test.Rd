@@ -17,7 +17,8 @@ pwr.norm.test(d = NULL, n = NULL, sig.level = 0.05, power = NULL,
   \item{power}{Power of test (1 minus Type II error probability)}
 \item{alternative}{a character string specifying the alternative hypothesis,
           must be one of "two.sided" (default), "greater" or
-          "less"}}
+          "less". "greater" corresponds to effect size d > 0, "less" to
+          d < 0, and "two.sided" to d != 0.}}
 \details{
  Exactly one of the parameters 'd','n','power' and
      'sig.level' must be passed as NULL, and that parameter is

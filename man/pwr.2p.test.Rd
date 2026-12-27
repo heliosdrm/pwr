@@ -19,7 +19,8 @@ pwr.2p.test(h = NULL, n = NULL, sig.level = 0.05, power = NULL,
   \item{power}{Power of test (1 minus Type II error probability)}
   \item{alternative}{a character string specifying the alternative hypothesis,
           must be one of "two.sided" (default), "greater" or
-          "less"}
+          "less". "greater" corresponds to effect size h > 0, "less" to
+          h < 0, and "two.sided" to h != 0.}
 }
 \details{
  Exactly one of the parameters 'h','n', 'power' and
