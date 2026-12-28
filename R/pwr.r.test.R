@@ -30,10 +30,10 @@ function (n = NULL, r = NULL, sig.level = 0.05, power = NULL,
     }
     if (tside == 1) {
         p.body <- quote({
-            r<--r
+            r_alt <- -r
             ttt <- qt(sig.level, df = n - 2, lower.tail = FALSE)
             rc <- sqrt(ttt^2/(ttt^2 + n - 2))
-            zr <- atanh(r) + r/(2 * (n - 1))
+            zr <- atanh(r_alt) + r_alt/(2 * (n - 1))
             zrc <- atanh(rc) # + rc/(2 * (n - 1))
             pnorm((zr - zrc) * sqrt(n - 3))
         })
